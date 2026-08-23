@@ -34,6 +34,7 @@ Building AI applications with RAG, LLM Fine-Tuning, and Prompt Engineering.
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/godbaby2018)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=github&logoColor=white)](https://junsu22.github.io)
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=Velog&logoColor=white)](https://velog.io/@junsu22)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@hanbeomAI)
 
 ## Projects
 - **HanBeom** — AI assistant for foreigners living in Korea. RAG + Kakao API + 6 languages. [#1 Project of the Day](https://smollaunchpad.com/projects/hanbeom) · [Live](https://hanbeom.kr)
