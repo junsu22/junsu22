@@ -5,7 +5,7 @@ Building AI applications with RAG, LLM Fine-Tuning, and Prompt Engineering.
 ### Core Expertise
 
 - Retrieval-Augmented Generation (RAG)
-- LLM Fine-Tuning (LoRA · GGUF · Ollama)
+- LLM Fine-Tuning (LoRA · Ollama)
 - Hybrid Search (Vector + BM25)
 - Prompt Engineering
 - AI Evaluation (LangSmith, RAGAS)
