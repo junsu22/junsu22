@@ -37,5 +37,5 @@ Building AI applications with RAG, LLM Fine-Tuning, and Prompt Engineering.
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@hanbeomAI)
 
 ## Projects
-- **HanBeom** — AI assistant for foreigners living in Korea. RAG + Kakao API + 6 languages. [#1 Project of the Day](https://smollaunchpad.com/projects/hanbeom) · [Live](https://hanbeom.kr)
+- **HanBeom** — AI assistant for foreigners living in Korea. RAG + Kakao API + 6 languages. [SmolLaunchpad #1](https://smollaunchpad.com/projects/hanbeom) · [Smol Startup #2](https://smolstartup.com/projects/hanbeom) · [Live](https://hanbeom.kr)
 - **WithBuddy AI** — HR chatbot for Korean companies. Hybrid search, BM25, LangChain. [Showcase](https://junsu22.github.io/withbuddy-showcase/withbuddy_ai_report.html)
