@@ -1,6 +1,7 @@
-## AI Engineer
+### AI Engineer & Practical Builder
 
-Building AI applications with RAG, LLM Fine-Tuning, and Prompt Engineering.
+일상의 사소한 불편함이나 호기심을 해결하기 위해 필요한 도구를 직접 만들고 실험합니다.  
+*Turning everyday curiosity into working software, one line at a time.*
 
 ### Core Expertise
 
