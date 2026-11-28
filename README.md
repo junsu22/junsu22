@@ -1,5 +1,4 @@
-일상의 사소한 불편함이나 호기심을 해결하기 위해 필요한 도구를 직접 만들고 실험합니다.
-
+일상의 사소한 불편함이나 호기심을 해결하기 위해 필요한 도구를 직접 만들고 실험합니다.  
 *Turning everyday curiosity into working software, one line at a time.*
 
 ### Core Expertise
@@ -13,7 +12,6 @@
 
 
 <!--
----
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)]()
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)]()
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)]()
@@ -28,8 +26,6 @@
 [![LangSmith](https://img.shields.io/badge/LangSmith-1C3C5A?style=flat-square&logo=langchain&logoColor=white)]()
 [![RAGAS](https://img.shields.io/badge/RAGAS-6B46C1?style=flat-square&logo=pytest&logoColor=white)]()
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/junsu22)
-
----
 -->
 
 
@@ -40,4 +36,10 @@
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/godbaby2018)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=github&logoColor=white)](https://junsu22.github.io)
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=Velog&logoColor=white)](https://velog.io/@junsu22)
-[![Youtube](https://img.shields.io/badge/Youtube-FF0000?style=flat-square&logo=youtube&logoColor=white)](
+[![Youtube](https://img.shields.io/badge/Youtube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@hanbeomAI)
+-->
+
+## Projects
+
+- **HanBeom** – AI assistant for foreigners living in Korea. RAG + Kakao API + 6 languages. [Smollaunchpad #1](https://smollaunchpad.com/projects/hanbeom) · [Smol Startup #2](https://smolstartup.com/projects/hanbeom) · [Live](https://hanbeom.kr)
+- **WithBuddy AI** – HR chatbot for Korean companies. Hybrid search, BM25, LangChain. [Showcase](https://junsu22.github.io/withbuddy-showcase/withbuddy_ai_report.html)
