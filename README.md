@@ -41,6 +41,6 @@
 
 ## Projects
 
-- **HanBeom** – AI assistant for foreigners living in Korea. RAG + Kakao API + 6 languages. [Smollaunchpad #1](https://smollaunchpad.com/projects/hanbeom) · [Smol Startup #2](https://smolstartup.com/projects/hanbeom) · [Live](https://hanbeom.kr)
+- **HanBeom** – AI assistant for foreigners living in Korea. RAG + Kakao API + 6 languages. [Smollaunchpad #1](https://smollaunchpad.com/projects/hanbeom) · [Smol Startup #2](https://smolstartup.com/projects/hanbeom) · [GitHub](https://github.com/junsu22/hanbeom) · 배포 서버 일시 중지
 - **WithBuddy AI** – HR chatbot for Korean companies. Hybrid search, BM25, LangChain. [Showcase](https://junsu22.github.io/withbuddy-showcase/withbuddy_ai_report.html)
-- **GYEOP** – Weather-aware 3-piece layering fashion storefront. Next.js, TypeScript, Tailwind CSS, Zustand. [Live](https://gyeop-lilac.vercel.app/)
+- **GYEOP** – Weather-driven 3-piece layering fashion storefront mockup with Open-Meteo API. [Live](https://gyeop-lilac.vercel.app/) · [GitHub](https://github.com/junsu22/gyeop)
